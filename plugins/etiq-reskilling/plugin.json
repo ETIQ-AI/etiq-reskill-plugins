@@ -49,42 +49,31 @@
             {
               "description": "Review one answer on request",
               "prompt": "Write three subject lines for an email announcing our new returns policy. Then review my prompt with Etiq.",
-              "tools_triggered": [
-                "request_review"
-              ],
+              "tools_triggered": "request_review",
               "expected_behavior": "Writes the subject lines, then calls request_review with the user's message verbatim as prompt and the assistant's full reply as answer. The Etiq panel appears and fills in with coaching, then verification."
             },
             {
               "description": "Turn reviews on for the conversation",
               "prompt": "Turn on Etiq reviews for this chat. Summarise the main causes of the 2008 financial crisis in five bullet points.",
-              "tools_triggered": [
-                "request_review"
-              ],
+              "tools_triggered": "request_review",
               "expected_behavior": "Confirms in one line that prompts and answers in this chat will go to Etiq, writes the summary, then calls request_review with the user's message verbatim as prompt and the assistant's full reply as answer. The Etiq panel appears and fills in with coaching, then verification."
             },
             {
               "description": "Ask how good a prompt was",
               "prompt": "Give me a recipe for pancakes. How good was that prompt? Use Etiq to coach me on it.",
-              "tools_triggered": [
-                "request_review"
-              ],
+              "tools_triggered": "request_review",
               "expected_behavior": "Gives the recipe, then calls request_review with the user's message verbatim as prompt and the recipe as answer, and passes the coaching on when it lands."
             },
             {
               "description": "Check an answer that cites sources",
               "prompt": "What does the UK's ICO say about using AI with personal data? Cite your sources, then check the answer with Etiq.",
-              "tools_triggered": [
-                "request_review"
-              ],
+              "tools_triggered": "request_review",
               "expected_behavior": "Answers with cited sources, then calls request_review passing the cited sources as references and any URLs as links. Verification checks the claims against them."
             },
             {
               "description": "Fetch a review's results",
               "prompt": "Explain what an HTTP 401 error means in one paragraph. Review it with Etiq and tell me what the verification found.",
-              "tools_triggered": [
-                "request_review",
-                "get_review"
-              ],
+              "tools_triggered": "request_review, get_review",
               "expected_behavior": "Explains the error, calls request_review, then calls get_review with the returned review_id to report the verification findings faithfully once they are ready."
             }
           ],
