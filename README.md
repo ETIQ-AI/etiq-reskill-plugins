@@ -58,8 +58,11 @@ SUBMITTING.md                     how a plugin reaches each directory, and how t
 3. Release it as [SUBMITTING.md](SUBMITTING.md) describes. Claude's directory picks up
    changes from `main`. ChatGPT's needs a new ZIP uploaded.
 
-A skill names the MCP server's tools and their parameters. The server is maintained
-separately by Etiq. When a tool changes, the skill must change in step.
+A skill says **when** to use the Etiq service. **How** to call its tools, and how to report
+what they return, is described by the server itself, so those rules reach every client
+whether or not the plugin is installed, and change when the server does. Keep it that way:
+a rule copied into a skill ships on the directories' clock, not Etiq's, and can only drift.
+The server is maintained separately by Etiq.
 
 ## Security
 
