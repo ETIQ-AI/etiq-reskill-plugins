@@ -46,6 +46,7 @@ plugins/<plugin>/                 one folder per plugin, submitted to both direc
   assets/                           icons
   README.md                         the plugin's documentation and listing text
   LICENSE                           the plugin's licence (a copy of the one at the root)
+submissions/claude/screenshots/   the PNGs Claude's connector listing needs, and their prompts
 scripts/check.py                  checks every plugin against both directories' rules
 scripts/build-chatgpt-zip.sh      builds the ZIP ChatGPT's directory takes
 SUBMITTING.md                     how a plugin reaches each directory, and how to release it

@@ -6,3 +6,6 @@ dist/
 Thumbs.db
 desktop.ini
 __MACOSX/
+
+# Raw screen captures kept for re-cropping; only the finished PNGs are committed.
+submissions/claude/screenshots/raw/

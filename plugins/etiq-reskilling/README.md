@@ -22,7 +22,12 @@ counts towards your progress.
 You need an Etiq Reskilling account. Sign up at [reskill.etiq.ai](https://reskill.etiq.ai).
 
 1. Install the plugin from your assistant's directory. Or add the connector by hand, with the
-   URL `https://reskill.etiq.ai/mcp`.
+   URL `https://reskill.etiq.ai/mcp`. In Claude Code, install it from Etiq's marketplace:
+
+   ```sh
+   /plugin install etiq-reskilling --marketplace ETIQ-AI/etiq-reskill-plugins
+   ```
+
 2. The first time Etiq is used, your assistant asks you to sign in with your Etiq account
    and to approve access. You can disconnect at any time in the assistant's connector
    settings.
