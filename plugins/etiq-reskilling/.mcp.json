@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "etiq": {
+      "type": "http",
+      "url": "https://reskill.etiq.ai/mcp"
+    }
+  }
+}

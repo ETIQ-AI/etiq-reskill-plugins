@@ -1,0 +1,16 @@
+{
+  "name": "etiq",
+  "description": "Etiq AI's plugins for AI assistants: coaching on how you prompt, and a check on the answers you get.",
+  "owner": {
+    "name": "Etiq AI",
+    "email": "info@etiq.ai",
+    "url": "https://www.etiq.ai"
+  },
+  "plugins": [
+    {
+      "name": "etiq-reskilling",
+      "source": "./plugins/etiq-reskilling",
+      "description": "Coaching on how you prompt, and a check on the answers you get, from your Etiq Reskilling account."
+    }
+  ]
+}

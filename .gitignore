@@ -1,0 +1,8 @@
+# Built submission archives (scripts/build-chatgpt-zip.sh).
+dist/
+
+# Operating system clutter. Claude's directory refuses a plugin folder that contains any.
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/

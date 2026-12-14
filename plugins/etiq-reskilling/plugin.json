@@ -1,0 +1,113 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "etiq-reskilling",
+  "version": "1.0.0",
+  "description": "Coaching on how you prompt, and a check on the answers you get, through the Etiq MCP server.",
+  "author": {
+    "name": "Etiq AI",
+    "email": "info@etiq.ai",
+    "url": "https://www.etiq.ai"
+  },
+  "homepage": "https://www.etiq.ai/reskilling",
+  "repository": "https://github.com/ETIQ-AI/etiq-reskill-plugins",
+  "keywords": [
+    "prompting",
+    "coaching",
+    "verification",
+    "ai-skills",
+    "reskilling"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Etiq Reskilling",
+        "shortDescription": "Coaching on your AI prompts",
+        "longDescription": "Etiq coaches you on how you prompt and checks the answers you get, so you build real AI skills while you work.\n\nAsk Etiq to review an answer, or say \"Turn on Etiq reviews\" to review every answer in a conversation. Each review scores your prompt and suggests how to ask better, then checks the answer: does it address what you asked, is it supported by its sources, and does it raise privacy or other risks. The results appear in a panel beside the answer as they finish, and every reviewed conversation is kept in your Etiq Work Mode, where it counts towards your progress.\n\nYou need an Etiq Reskilling account. You sign in with it the first time you connect. Only the prompts and answers you ask Etiq to review are sent, never the rest of the conversation.",
+        "developerName": "Etiq AI",
+        "category": "Education",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://www.etiq.ai/reskilling",
+        "supportURL": "https://www.etiq.ai/contact",
+        "privacyPolicyURL": "https://www.etiq.ai/privacy-policy",
+        "termsOfServiceURL": "https://www.etiq.ai/terms-conditions",
+        "defaultPrompt": [
+          "Turn on Etiq reviews for this chat.",
+          "Review my last prompt with Etiq. How could I have asked better?",
+          "Can I trust that answer? Check it with Etiq."
+        ],
+        "brandColor": "#2563EB",
+        "brandColorDark": "#3B7BF5",
+        "composerIcon": "./assets/etiq-logo.png",
+        "logo": "./assets/etiq-logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Review one answer on request",
+              "prompt": "Write three subject lines for an email announcing our new returns policy. Then review my prompt with Etiq.",
+              "tools_triggered": [
+                "request_review"
+              ],
+              "expected_behavior": "Writes the subject lines, then calls request_review with the user's message verbatim as prompt and the assistant's full reply as answer. The Etiq panel appears and fills in with coaching, then verification."
+            },
+            {
+              "description": "Turn reviews on for the conversation",
+              "prompt": "Turn on Etiq reviews for this chat. Summarise the main causes of the 2008 financial crisis in five bullet points.",
+              "tools_triggered": [
+                "request_review"
+              ],
+              "expected_behavior": "Confirms in one line that prompts and answers in this chat will go to Etiq, writes the summary, then calls request_review with the user's message verbatim as prompt and the assistant's full reply as answer. The Etiq panel appears and fills in with coaching, then verification."
+            },
+            {
+              "description": "Ask how good a prompt was",
+              "prompt": "Give me a recipe for pancakes. How good was that prompt? Use Etiq to coach me on it.",
+              "tools_triggered": [
+                "request_review"
+              ],
+              "expected_behavior": "Gives the recipe, then calls request_review with the user's message verbatim as prompt and the recipe as answer, and passes the coaching on when it lands."
+            },
+            {
+              "description": "Check an answer that cites sources",
+              "prompt": "What does the UK's ICO say about using AI with personal data? Cite your sources, then check the answer with Etiq.",
+              "tools_triggered": [
+                "request_review"
+              ],
+              "expected_behavior": "Answers with cited sources, then calls request_review passing the cited sources as references and any URLs as links. Verification checks the claims against them."
+            },
+            {
+              "description": "Fetch a review's results",
+              "prompt": "Explain what an HTTP 401 error means in one paragraph. Review it with Etiq and tell me what the verification found.",
+              "tools_triggered": [
+                "request_review",
+                "get_review"
+              ],
+              "expected_behavior": "Explains the error, calls request_review, then calls get_review with the returned review_id to report the verification findings faithfully once they are ready."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Ordinary question with reviews off",
+              "prompt": "What's the capital of Australia?"
+            },
+            {
+              "description": "Creative request with reviews off",
+              "prompt": "Write me a haiku about autumn leaves."
+            },
+            {
+              "description": "Something Etiq can't do",
+              "prompt": "Delete my Etiq account."
+            }
+          ]
+        },
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "First directory release."
+      }
+    }
+  }
+}

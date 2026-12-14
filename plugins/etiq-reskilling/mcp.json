@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "etiq": {
+      "type": "streamable-http",
+      "url": "https://reskill.etiq.ai/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://reskill.etiq.ai/o/authorize/",
+            "tokenUrl": "https://reskill.etiq.ai/o/token/",
+            "client": {
+              "mode": "cimd"
+            },
+            "baseScopes": ["mcp"],
+            "defaultScopes": ["mcp"]
+          }
+        }
+      }
+    }
+  }
+}

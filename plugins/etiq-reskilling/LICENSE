@@ -1,0 +1,270 @@
+Etiq Reskilling Plugin Licence
+
+Last updated: 10 December 2026
+
+This Etiq Reskilling Plugin Licence (the “Licence”) is between you and the Etiq
+AI entity that owns the Plugin you are accessing or using (“Etiq AI” or “we”).
+“You” means the person or organisation that downloads, installs or uses the
+Plugin. The Plugin is not intended for and should not be used by anyone under
+the age of 16. If you install the Plugin for an organisation, you must ensure
+that everyone who uses it on that organisation’s behalf is at least 16 years
+old.
+
+1. Scope of this Licence
+
+1.1. Plugin. This Licence governs your use of the Plugin: the Etiq Reskilling
+plugin for AI assistants, consisting of the files distributed with this
+Licence (its skills, manifests, documentation and images). The Plugin and its
+permitted use are further described in the Documentation. The term “Plugin”
+includes the Documentation unless otherwise specified.
+
+1.2. The Etiq Reskilling Service. The Plugin connects your AI assistant to the
+Etiq Reskilling service and its MCP server at https://reskill.etiq.ai (the
+“Service”). This Licence does not govern the Service. Your Etiq Reskilling
+account and your use of the Service are governed by Etiq AI’s Terms of Service
+(https://www.etiq.ai/terms-conditions) and Privacy Policy
+(https://www.etiq.ai/privacy-policy).
+
+1.3. AI Assistants. This Licence does not apply to the AI assistant you use the
+Plugin with (for example Claude or ChatGPT). You should have a separate
+agreement with the provider of that assistant.
+
+2. Licence Rights
+
+2.1. Your Licence. Subject to the terms and conditions of this Licence, Etiq AI
+grants you a non-exclusive, non-sublicensable, non-transferable, royalty-free
+licence to download, install and use unmodified copies of the Plugin with a
+supported AI assistant, solely to access the Service, for your own personal or
+business purposes, in accordance with this Licence, the Documentation and all
+Laws.
+
+2.2. Directory Operators. Etiq AI grants each Directory Operator a
+non-exclusive, royalty-free licence to host, reproduce, display, review and
+distribute unmodified copies of the Plugin through its plugin, connector or app
+directories and marketplaces, and to let its users install and use the Plugin
+under Section 2.1.
+
+3. Restrictions
+
+3.1. Except as expressly permitted in this Licence, you will not: (a) modify,
+adapt or create derivative works of any part of the Plugin, except as Section
+3.2 permits; (b) sell, rent, lease, sublicense or distribute the Plugin, other
+than by referring others to Etiq AI’s published copy or to a Directory
+Operator’s listing; (c) incorporate the Plugin into a product or service that
+you provide to a third party; (d) circumvent any mechanism in the Plugin or the
+Service intended to limit or secure their use, including authentication; (e)
+reverse engineer, disassemble, decompile or otherwise seek to obtain or derive
+the source code, underlying ideas, algorithms or non-public APIs of the
+Service, except to the extent expressly permitted by applicable law (and then
+only upon advance notice to us); (f) remove or obscure any proprietary or other
+notices contained in the Plugin, including this Licence; (g) present the Plugin,
+or anything derived from it, as published or endorsed by anyone other than Etiq
+AI; (h) use the Plugin for competitive analysis or to build competitive
+products; or (i) encourage or assist any third party to do any of the
+foregoing.
+
+3.2. Your Modifications. You may modify your own installed copy of the Plugin
+(for example, the wording of a skill) solely to adapt it to your own use. Any
+modified Plugin constitutes “Your Modifications”. You may use Your
+Modifications only with your own installation and may not distribute them to
+any third party. Etiq AI has no support, warranty, indemnification or other
+obligation or liability with respect to Your Modifications or their
+combination, interaction or use with the Plugin or the Service.
+
+4. AI Assistants and Third-Party Products
+
+4.1. The Plugin works inside AI assistants and other products provided by third
+parties. When you use the Plugin, the provider of your AI assistant processes
+your conversations, and decides what the assistant sends to the Service,
+under your agreement with that provider. We are not responsible for any access
+to or use of your data by third-party providers or their products or services,
+or for the security or privacy practices of any third-party provider or its
+products or services. You are solely responsible for your decision to use the
+Plugin with a third-party product or service. ETIQ AI DISCLAIMS ALL LIABILITY
+AND RESPONSIBILITY FOR ANY THIRD-PARTY PRODUCTS OR SERVICES (WHETHER SUPPORT,
+AVAILABILITY, SECURITY OR OTHERWISE) OR FOR THE ACTS OR OMISSIONS OF ANY
+THIRD-PARTY PROVIDERS OR VENDORS.
+
+5. Privacy. The Plugin runs no code on your device and stores nothing on it.
+When you ask for a review, your AI assistant sends the data the Documentation
+lists to the Service. Etiq AI handles that data as its Privacy Policy describes.
+
+6. No-Charge Plugin. Etiq AI provides the Plugin free of charge. We may change,
+suspend or withdraw the Plugin, or any of its features, at any time and for any
+reason in our sole discretion, without liability to you. We have no obligation
+to provide support for, or new versions of, the Plugin, although you may contact
+us as the Documentation describes. To the maximum extent permitted by
+applicable law, we disclaim all obligations or liabilities with respect to the
+Plugin, including any support, warranty and indemnity obligations, subject to
+Section 10.
+
+7. Ownership and Feedback. The Plugin is made available on a limited licence
+basis, and no ownership right is conveyed to you. Etiq AI and its licensors
+have and retain all right, title and interest, including all intellectual
+property rights, in and to Etiq AI Technology (including the Plugin). From time
+to time, you may choose to submit Feedback to us. Etiq AI may in connection
+with any of its products or services freely use, copy, disclose, licence,
+distribute and exploit any Feedback in any manner without any obligation,
+royalty or restriction based on intellectual property rights or otherwise.
+Nothing in this Licence limits Etiq AI's right to independently use, develop,
+evaluate, or market products or services, whether incorporating Feedback or
+otherwise.
+
+8. Term and Termination
+
+8.1. Term. This Licence is effective from when you first download, install or
+use the Plugin and continues until terminated as set forth herein.
+
+8.2. Termination. You may terminate this Licence at any time by uninstalling the
+Plugin and deleting all copies of it. Etiq AI may terminate this Licence
+immediately upon notice if you breach it, or if Etiq AI withdraws the Plugin
+under Section 6.
+
+8.3. Effects of Termination. Upon termination of this Licence, your licence to
+the Plugin terminates and you must cease using and delete all copies of the
+Plugin in your possession, including Your Modifications. Termination of this
+Licence does not by itself close your Etiq Reskilling account, which the Terms
+of Service govern.
+
+8.4. Survival. The following Sections will survive any termination of this
+Licence: 3 (Restrictions), 4 (AI Assistants and Third-Party Products), 6
+(No-Charge Plugin) (disclaimers only), 7 (Ownership and Feedback), 8 (Term and
+Termination), 9 (Warranty Disclaimer), 10 (Limitations of Liability), 11
+(Dispute Resolution) and 13 (General Provisions).
+
+9. Warranty Disclaimer. THE PLUGIN IS PROVIDED “AS IS,” AND ETIQ AI AND ITS
+SUPPLIERS EXPRESSLY DISCLAIM ANY AND ALL WARRANTIES AND REPRESENTATIONS OF ANY
+KIND, INCLUDING ANY WARRANTY OF NON-INFRINGEMENT, TITLE, FITNESS FOR A
+PARTICULAR PURPOSE, FUNCTIONALITY, OR MERCHANTABILITY, WHETHER EXPRESS,
+IMPLIED, OR STATUTORY. ETIQ AI WILL NOT BE LIABLE FOR DELAYS, INTERRUPTIONS,
+SERVICE FAILURES OR OTHER PROBLEMS INHERENT IN USE OF THE INTERNET AND
+ELECTRONIC COMMUNICATIONS OR OTHER SYSTEMS OUTSIDE THE REASONABLE CONTROL OF
+ETIQ AI. TO THE MAXIMUM EXTENT PERMITTED BY LAW, NEITHER ETIQ AI NOR ANY OF ITS
+THIRD PARTY SUPPLIERS MAKES ANY REPRESENTATION, WARRANTY OR GUARANTEE AS TO THE
+RELIABILITY, TIMELINESS, QUALITY, SUITABILITY, TRUTH, AVAILABILITY, ACCURACY OR
+COMPLETENESS OF THE PLUGIN OR ANY CONTENT GENERATED WITH IT, INCLUDING ANY
+COACHING, SCORE OR VERIFICATION, WHICH ARE PRODUCED AUTOMATICALLY AND MAY BE
+WRONG, OR THAT: (A) THE USE OF THE PLUGIN WILL BE SECURE, TIMELY, UNINTERRUPTED
+OR ERROR-FREE; (B) THE PLUGIN WILL OPERATE IN COMBINATION WITH ANY PARTICULAR
+AI ASSISTANT, HARDWARE, SOFTWARE, SYSTEM, OR DATA; (C) THE PLUGIN WILL MEET
+YOUR REQUIREMENTS OR EXPECTATIONS; OR (D) ERRORS OR DEFECTS WILL BE CORRECTED.
+YOU MAY HAVE OTHER STATUTORY RIGHTS, BUT THE DURATION OF STATUTORILY REQUIRED
+WARRANTIES, IF ANY, WILL BE LIMITED TO THE SHORTEST PERIOD PERMITTED BY LAW.
+
+10. Limitations of Liability
+
+10.1. Consequential Damages Waiver. NEITHER PARTY (NOR ITS SUPPLIERS) WILL HAVE
+ANY LIABILITY ARISING OUT OF OR RELATED TO THIS LICENCE FOR ANY LOSS OF USE,
+LOST OR INACCURATE DATA, LOST PROFITS, FAILURE OF SECURITY MECHANISMS,
+INTERRUPTION OF BUSINESS, COSTS OF DELAY OR ANY INDIRECT, SPECIAL, INCIDENTAL,
+RELIANCE OR CONSEQUENTIAL DAMAGES OF ANY KIND, EVEN IF INFORMED OF THE
+POSSIBILITY OF SUCH DAMAGES IN ADVANCE.
+
+10.2. Liability Cap. ETIQ AI’S MAXIMUM AGGREGATE LIABILITY TO YOU ARISING OUT
+OF OR RELATED TO THIS LICENCE OR THE PLUGIN WILL BE UK £100.
+
+10.3. Liability That Cannot Be Limited. Nothing in this Licence limits or
+excludes either party’s liability for death or personal injury caused by its
+negligence, for fraud or fraudulent misrepresentation, or for any other
+liability that cannot be limited or excluded under applicable law.
+
+10.4. Nature of Claims. The waivers and limitations specified in this Section
+10 apply regardless of the form of action, whether in contract, tort
+(including negligence), strict liability or otherwise.
+
+11. Dispute Resolution
+
+11.1. Informal Resolution. In the event of any controversy or claim arising out
+of or relating to this Licence, the parties will consult and negotiate with
+each other and, recognizing their mutual interests, attempt to reach a solution
+satisfactory to both parties. If the parties do not reach settlement within a
+period of sixty (60) days, either party may pursue relief as may be available
+under this Licence pursuant to Section 11.2 (Governing Law; Jurisdiction). All
+negotiations pursuant to this Section 11.1 will be confidential and treated as
+compromise and settlement negotiations for purposes of all rules and codes of
+evidence of applicable legislation and jurisdictions.
+
+11.2. Governing Law; Jurisdiction. This Licence will be governed by and
+construed in accordance with the applicable laws of the UK. Each party
+irrevocably agrees that any legal action, suit or proceeding arising out of or
+related to this Licence must be brought solely and exclusively in, and will be
+subject to the service of process and other applicable procedural rules of,
+the UK court in London, and each party irrevocably submits to the sole and
+exclusive personal jurisdiction of the courts in the UK generally and
+unconditionally, with respect to any action, suit or proceeding brought by it
+or against it by the other party. If you use the Plugin as a consumer, this
+Section 11.2 does not deprive you of the protection of the mandatory laws of,
+or your right to bring proceedings in, the country where you live.
+
+11.3. Injunctive Relief; Enforcement. Notwithstanding Section 11.1 (Informal
+Resolution) and Section 11.2 (Governing Law; Jurisdiction), nothing in this
+Licence will prevent Etiq AI from seeking injunctive relief with respect to a
+violation of intellectual property rights or enforcement or recognition of any
+award or order in any appropriate jurisdiction.
+
+12. Changes to this Licence. We may modify this Licence from time to time by
+publishing a new version with the Plugin, with its “Last updated” date
+changed. A new version applies to copies of the Plugin distributed with it and
+to your continued use of the Plugin after the date it is published. If you do
+not agree to a new version, you must stop using the Plugin.
+
+13. General Provisions
+
+13.1. Notices. Any notice under this Licence must be given in writing. We may
+provide notice to you by email or through your Etiq Reskilling account. You may
+give notice to us at info@etiq.ai. Our notices to you will be deemed given upon
+the first business day after we send them. Your notices to us will be deemed
+given upon our receipt.
+
+13.2. Force Majeure. Neither party will be liable to the other for any delay or
+failure to perform any obligation under this Licence if the delay or failure is
+due to events which are beyond the reasonable control of such party, such as a
+strike, blockade, war, act of terrorism, riot, natural disaster, failure or
+diminishment of power or telecommunications or data networks or services, or
+refusal of a license by a government agency.
+
+13.3. Assignment. You may not assign or transfer this Licence without our prior
+written consent. Any attempt by you to transfer or assign this Licence except
+as expressly authorised above will be null and void. We may assign our rights
+and obligations under this Licence (in whole or in part) without your consent.
+
+13.4. Waivers. No failure or delay by the injured party to this Licence in
+exercising any right, power or privilege hereunder will operate as a waiver
+thereof, nor will any single or partial exercise thereof preclude any other or
+further exercise thereof or the exercise of any right, power or privilege
+hereunder at law or equity.
+
+13.5. Interpretation. As used herein, “including” (and its variants) means
+“including without limitation” (and its variants). Headings are for
+convenience only. If any provision of this Licence is held to be void, invalid,
+unenforceable or illegal, the other provisions will continue in full force and
+effect.
+
+14. Definitions. Certain capitalised terms are defined in this Section 14, and
+others are defined contextually in this Licence.
+
+“Directory Operator” means a provider of an AI assistant that lists the Plugin
+in a directory or marketplace for its users, such as Anthropic for Claude and
+OpenAI for ChatGPT, and its Affiliates.
+
+“Affiliate” means an entity which, directly or indirectly, owns or controls, is
+owned or is controlled by or is under common ownership or control with a party,
+where “control” means the power to direct the management or affairs of an
+entity, and “ownership” means the beneficial ownership of greater than 50% of
+the voting equity securities or other equivalent voting interests of the
+entity.
+
+“Documentation” means the README distributed with the Plugin and our other
+standard published documentation for the Plugin.
+
+“Etiq AI Technology” means the Plugin, the Service, their “look and feel”, any
+and all related or underlying technology and any modifications or derivative
+works of the foregoing, including as they may incorporate Feedback.
+
+“Feedback” means comments, questions, ideas, suggestions or other feedback
+relating to the Plugin or the Service.
+
+“Laws” means all applicable local, state, federal and international laws,
+regulations and conventions, including those related to data privacy and data
+transfer, international communications and the exportation of technical or
+personal data.

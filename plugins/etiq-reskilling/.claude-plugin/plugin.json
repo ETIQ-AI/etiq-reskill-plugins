@@ -1,0 +1,25 @@
+{
+  "name": "etiq-reskilling",
+  "displayName": "Etiq Reskilling",
+  "version": "1.0.0",
+  "description": "Coaching on how you prompt, and a check on the answers you get. Ask Etiq to review an answer, or turn reviews on for a conversation, and the results land in your Etiq Work Mode.",
+  "author": {
+    "name": "Etiq AI",
+    "email": "info@etiq.ai",
+    "url": "https://www.etiq.ai"
+  },
+  "homepage": "https://www.etiq.ai/reskilling",
+  "repository": "https://github.com/ETIQ-AI/etiq-reskill-plugins",
+  "documentationUrl": "https://github.com/ETIQ-AI/etiq-reskill-plugins/tree/main/plugins/etiq-reskilling#readme",
+  "keywords": [
+    "prompting",
+    "coaching",
+    "verification",
+    "ai-skills",
+    "reskilling"
+  ],
+  "icon": "./assets/etiq-logo.png",
+  "supportUrl": "https://www.etiq.ai/contact",
+  "privacyPolicyUrl": "https://www.etiq.ai/privacy-policy",
+  "termsOfServiceUrl": "https://www.etiq.ai/terms-conditions"
+}
